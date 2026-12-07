@@ -1,0 +1,166 @@
+{
+  "updated": "2026-12-07T03:20:45.990088+00:00",
+  "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
+  "year": 2026,
+  "launches_total": 286,
+  "failures": 8,
+  "planned_rest_of_year": 33,
+  "by_country": [
+    [
+      "United States",
+      163
+    ],
+    [
+      "China",
+      89
+    ],
+    [
+      "Russia",
+      17
+    ],
+    [
+      "Europe",
+      8
+    ],
+    [
+      "India",
+      4
+    ],
+    [
+      "Japan",
+      4
+    ],
+    [
+      "South Korea",
+      1
+    ]
+  ],
+  "launch_sites": [
+    {
+      "name": "Vandenberg (US)",
+      "n": 77,
+      "lat": 34.63,
+      "lon": -120.61
+    },
+    {
+      "name": "Cape Canaveral (US)",
+      "n": 59,
+      "lat": 28.56,
+      "lon": -80.58
+    },
+    {
+      "name": "Jiuquan (China)",
+      "n": 32,
+      "lat": 40.91,
+      "lon": 100.27
+    },
+    {
+      "name": "Wenchang (China)",
+      "n": 23,
+      "lat": 19.6,
+      "lon": 110.94
+    },
+    {
+      "name": "Mahia (New Zealand)",
+      "n": 19,
+      "lat": -39.26,
+      "lon": 177.86
+    },
+    {
+      "name": "Taiyuan (China)",
+      "n": 17,
+      "lat": 38.86,
+      "lon": 111.58
+    },
+    {
+      "name": "Plesetsk (Russia)",
+      "n": 10,
+      "lat": 62.93,
+      "lon": 40.48
+    },
+    {
+      "name": "Haiyang, sea launch (China)",
+      "n": 9,
+      "lat": 30.03,
+      "lon": 118.44
+    },
+    {
+      "name": "Xichang (China)",
+      "n": 8,
+      "lat": 28.25,
+      "lon": 102.03
+    },
+    {
+      "name": "Kourou (French Guiana)",
+      "n": 7,
+      "lat": 5.25,
+      "lon": -52.78
+    },
+    {
+      "name": "Baikonur (Kazakhstan)",
+      "n": 6,
+      "lat": 46.01,
+      "lon": 63.46
+    },
+    {
+      "name": "Sriharikota (India)",
+      "n": 4,
+      "lat": 13.73,
+      "lon": 80.23
+    },
+    {
+      "name": "Kennedy Space Center (US)",
+      "n": 4,
+      "lat": 28.61,
+      "lon": -80.6
+    },
+    {
+      "name": "Tanegashima (Japan)",
+      "n": 3,
+      "lat": 30.4,
+      "lon": 130.98
+    },
+    {
+      "name": "Starbase, Texas (US)",
+      "n": 2,
+      "lat": 26.0,
+      "lon": -97.16
+    },
+    {
+      "name": "Kii (Japan)",
+      "n": 1,
+      "lat": 33.54,
+      "lon": 135.89
+    },
+    {
+      "name": "Wallops (US)",
+      "n": 1,
+      "lat": 37.83,
+      "lon": -75.49
+    },
+    {
+      "name": "Air launch",
+      "n": 1,
+      "lat": 8.72,
+      "lon": 167.73
+    },
+    {
+      "name": "Andøya (Norway)",
+      "n": 1,
+      "lat": 69.11,
+      "lon": 15.59
+    },
+    {
+      "name": "Naro (South Korea)",
+      "n": 1,
+      "lat": 34.43,
+      "lon": 127.54
+    },
+    {
+      "name": "Vostochny (Russia)",
+      "n": 1,
+      "lat": 51.88,
+      "lon": 128.33
+    }
+  ]
+}

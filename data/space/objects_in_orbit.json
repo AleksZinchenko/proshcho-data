@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-06T11:43:33.554448+00:00",
+  "source": "CelesTrak SATCAT boxscore, compiled by proshcho.com",
+  "onOrbit": 35642,
+  "ukraine": {
+    "active": 2,
+    "onOrbit": 7
+  },
+  "byCountry": [
+    {
+      "es": "Estados Unidos",
+      "uk": "США",
+      "code": "US",
+      "active": 13238,
+      "onOrbit": 18781
+    },
+    {
+      "es": "China",
+      "uk": "Китай",
+      "code": "PRC",
+      "active": 1631,
+      "onOrbit": 6268
+    },
+    {
+      "es": "Reino Unido",
+      "uk": "Велика Британія",
+      "code": "UK",
+      "active": 700,
+      "onOrbit": 727
+    },
+    {
+      "es": "Rusia (y la URSS)",
+      "uk": "Росія (і СРСР)",
+      "code": "CIS",
+      "active": 394,
+      "onOrbit": 6668
+    },
+    {
+      "es": "Japón",
+      "uk": "Японія",
+      "code": "JPN",
+      "active": 155,
+      "onOrbit": 340
+    },
+    {
+      "es": "Sin determinar",
+      "uk": "Не визначено",
+      "code": "TBD",
+      "active": 124,
+      "onOrbit": 154
+    },
+    {
+      "es": "Italia",
+      "uk": "Італія",
+      "code": "IT",
+      "active": 92,
+      "onOrbit": 106
+    },
+    {
+      "es": "India",
+      "uk": "Індія",
+      "code": "IND",
+      "active": 80,
+      "onOrbit": 199
+    },
+    {
+      "es": "Alemania",
+      "uk": "Німеччина",
+      "code": "GER",
+      "active": 79,
+      "onOrbit": 107
+    },
+    {
+      "es": "ESA",
+      "uk": "ЄКА",
+      "code": "ESA",
+      "active": 78,
+      "onOrbit": 134
+    }
+  ],
+  "debrisOnOrbit": 14992,
+  "activePayloads": 17593,
+  "payloadsOnOrbit": 20650
+}

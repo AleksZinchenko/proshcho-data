@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to the original page on proshcho.com."
+type: dataset
+title: "Про Що? (Proshcho) — open data: Number of the day, Knowledge of the day, long reads and space statistics"
+authors:
+  - name: "Про Що? (Proshcho)"
+    website: "https://proshcho.com"
+url: "https://proshcho.com/vidkryti-dani"
+repository-code: "https://github.com/AleksZinchenko/proshcho-data"
+license: CC-BY-4.0
+keywords:
+  - Ukraine
+  - science communication
+  - facts
+  - space launches
+  - multilingual
+  - Ukrainian

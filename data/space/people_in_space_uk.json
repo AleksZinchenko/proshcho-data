@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-07T03:20:45.990088+00:00",
+  "source": "Launch Library 2 (The Space Devs), compiled by proshcho.com",
+  "people": 10,
+  "stations": [
+    {
+      "crew": [
+        {
+          "name": "Чжу Яньчжу",
+          "agency": "Китай",
+          "name_en": "Zhu Yangzhu"
+        },
+        {
+          "name": "Тан Хунбо",
+          "agency": "Китай",
+          "name_en": "Tang Hongbo"
+        },
+        {
+          "name": "У І",
+          "agency": "Китай",
+          "name_en": "Wu Yi"
+        }
+      ],
+      "station": "«Тяньгун»",
+      "expedition": "Shenzhou 23 / Shenzhou 24"
+    },
+    {
+      "crew": [
+        {
+          "name": "Петро Дубров",
+          "agency": "Роскосмос",
+          "name_en": "Pyotr Dubrov"
+        },
+        {
+          "name": "Аніл Менон",
+          "agency": "NASA",
+          "name_en": "Anil Menon"
+        },
+        {
+          "name": "Джошуа Кутрик",
+          "agency": "Канада",
+          "name_en": "Joshua Kutryk"
+        },
+        {
+          "name": "Люк Делейні",
+          "agency": "NASA",
+          "name_en": "Luke Delaney"
+        },
+        {
+          "name": "Сергій Тетерятников",
+          "agency": "Роскосмос",
+          "name_en": "Sergey Teteryatnikov"
+        },
+        {
+          "name": "Анна Кікіна",
+          "agency": "Роскосмос",
+          "name_en": "Anna Kikina"
+        },
+        {
+          "name": "Джессіка Воткінс",
+          "agency": "NASA",
+          "name_en": "Jessica Watkins"
+        }
+      ],
+      "station": "МКС",
+      "expedition": "Expedition 75"
+    }
+  ]
+}
