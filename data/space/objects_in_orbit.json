@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T09:31:53.165291+00:00",
+  "updated": "2026-12-10T09:25:34.956003+00:00",
   "source": "CelesTrak SATCAT boxscore, compiled by proshcho.com",
-  "onOrbit": 35620,
+  "onOrbit": 35630,
   "ukraine": {
     "active": 2,
     "onOrbit": 7
@@ -11,15 +11,15 @@
       "es": "Estados Unidos",
       "uk": "США",
       "code": "US",
-      "active": 13226,
-      "onOrbit": 18767
+      "active": 13222,
+      "onOrbit": 18762
     },
     {
       "es": "China",
       "uk": "Китай",
       "code": "PRC",
       "active": 1631,
-      "onOrbit": 6264
+      "onOrbit": 6262
     },
     {
       "es": "Reino Unido",
@@ -32,8 +32,8 @@
       "es": "Rusia (y la URSS)",
       "uk": "Росія (і СРСР)",
       "code": "CIS",
-      "active": 392,
-      "onOrbit": 6666
+      "active": 408,
+      "onOrbit": 6683
     },
     {
       "es": "Japón",
@@ -78,7 +78,7 @@
       "onOrbit": 134
     }
   ],
-  "debrisOnOrbit": 14985,
-  "activePayloads": 17578,
-  "payloadsOnOrbit": 20635
+  "debrisOnOrbit": 14984,
+  "activePayloads": 17590,
+  "payloadsOnOrbit": 20646
 }

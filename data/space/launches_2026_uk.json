@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T15:23:52.513736+00:00",
+  "updated": "2026-12-10T15:21:31.035999+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 287,
+  "launches_total": 288,
   "failures": 8,
-  "planned_rest_of_year": 34,
+  "planned_rest_of_year": 36,
   "by_country": [
     [
       "США",
@@ -12,7 +12,7 @@
     ],
     [
       "Китай",
-      89
+      90
     ],
     [
       "Росія",
@@ -50,7 +50,7 @@
     },
     {
       "name": "Цзюцюань (Китай)",
-      "n": 32,
+      "n": 33,
       "lat": 40.91,
       "lon": 100.27
     },
