@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-13T15:20:52.709633+00:00",
+  "updated": "2026-12-14T15:21:38.508849+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 291,
+  "launches_total": 294,
   "failures": 8,
-  "planned_rest_of_year": 30,
+  "planned_rest_of_year": 31,
   "by_country": [
     [
       "США",
-      165
+      167
     ],
     [
       "Китай",
-      91
+      92
     ],
     [
       "Росія",
@@ -38,7 +38,7 @@
   "launch_sites": [
     {
       "name": "Ванденберг (США)",
-      "n": 79,
+      "n": 80,
       "lat": 34.63,
       "lon": -120.61
     },
@@ -56,13 +56,13 @@
     },
     {
       "name": "Веньчан (Китай)",
-      "n": 23,
+      "n": 24,
       "lat": 19.6,
       "lon": 110.94
     },
     {
       "name": "Махія (Нова Зеландія)",
-      "n": 19,
+      "n": 20,
       "lat": -39.26,
       "lon": 177.86
     },
