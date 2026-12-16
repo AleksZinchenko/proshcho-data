@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T15:20:39.426066+00:00",
+  "updated": "2026-12-16T15:16:57.314115+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 294,
+  "launches_total": 295,
   "failures": 8,
   "planned_rest_of_year": 27,
   "by_country": [
@@ -12,7 +12,7 @@
     ],
     [
       "China",
-      92
+      93
     ],
     [
       "Russia",
@@ -80,9 +80,9 @@
     },
     {
       "name": "Haiyang, sea launch (China)",
-      "n": 9,
-      "lat": 30.03,
-      "lon": 118.44
+      "n": 10,
+      "lat": 30.55,
+      "lon": 118.67
     },
     {
       "name": "Xichang (China)",
