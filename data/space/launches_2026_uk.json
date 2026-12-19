@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T09:25:48.820814+00:00",
+  "updated": "2026-12-19T09:25:27.725733+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 296,
+  "launches_total": 297,
   "failures": 8,
-  "planned_rest_of_year": 27,
+  "planned_rest_of_year": 18,
   "by_country": [
     [
       "США",
@@ -12,7 +12,7 @@
     ],
     [
       "Китай",
-      93
+      94
     ],
     [
       "Росія",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Тайюань (Китай)",
-      "n": 18,
+      "n": 19,
       "lat": 38.86,
       "lon": 111.58
     },
