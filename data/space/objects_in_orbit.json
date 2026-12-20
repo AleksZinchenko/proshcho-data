@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:52:57.319897+00:00",
+  "updated": "2026-12-19T21:11:25.256163+00:00",
   "source": "CelesTrak SATCAT boxscore, compiled by proshcho.com",
   "onOrbit": 35724,
   "ukraine": {
@@ -11,15 +11,15 @@
       "es": "Estados Unidos",
       "uk": "США",
       "code": "US",
-      "active": 13267,
-      "onOrbit": 18814
+      "active": 13266,
+      "onOrbit": 18813
     },
     {
       "es": "China",
       "uk": "Китай",
       "code": "PRC",
-      "active": 1647,
-      "onOrbit": 6274
+      "active": 1648,
+      "onOrbit": 6275
     },
     {
       "es": "Reino Unido",
