@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T09:24:54.256189+00:00",
+  "updated": "2026-12-21T09:25:53.179315+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 298,
+  "launches_total": 299,
   "failures": 8,
-  "planned_rest_of_year": 16,
+  "planned_rest_of_year": 15,
   "by_country": [
     [
       "United States",
@@ -12,7 +12,7 @@
     ],
     [
       "China",
-      94
+      95
     ],
     [
       "Russia",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Wenchang (China)",
-      "n": 24,
+      "n": 25,
       "lat": 19.6,
       "lon": 110.94
     },
