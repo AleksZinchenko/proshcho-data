@@ -18,6 +18,8 @@ But here is what is impressive: there are now over **11,000** such satellites in
 
 In October 2026, at the International Astronautical Congress (IAC), SpaceX explained how it achieves this. We have compiled the presentation, company reports, and data from space agencies into one story.
 
+**Video version.** We also made a 6-minute video on the same topic, with NASA footage — “How 17,000 satellites avoid colliding” (in Ukrainian): [watch on YouTube](https://www.youtube.com/watch?v=MDgJcCoAOsU).
+
 ## Why collisions in space are a catastrophe
 
 In orbit, there are no brakes, airbags, or shoulders. Everything there moves at an insane speed, and when two objects fly toward each other, their relative speed can reach 15 km per second.

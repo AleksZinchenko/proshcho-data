@@ -18,6 +18,8 @@ Pero esto es lo impresionante: en órbita hay ahora mismo más de **11 000** de 
 
 En octubre de 2026, durante el Congreso Astronáutico Internacional (IAC), SpaceX explicó cómo logra esto. Hemos recopilado la ponencia, los informes de la empresa y los datos de las agencias espaciales en un solo relato.
 
+**Versión en vídeo.** Sobre el mismo tema hicimos un vídeo de 6 minutos con imágenes de la NASA — «Cómo evitan colisionar 17 000 satélites» (en ucraniano): [verlo en YouTube](https://www.youtube.com/watch?v=MDgJcCoAOsU).
+
 ## Por qué una colisión en el espacio es una catástrofe
 
 En órbita no hay frenos, ni airbags, ni arcenes. Allí todo se mueve a una velocidad vertiginosa y, cuando dos objetos vuelan el uno hacia el otro, su velocidad relativa puede alcanzar los 15 km por segundo.

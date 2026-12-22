@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21T09:25:53.179315+00:00",
+  "updated": "2026-12-22T09:27:03.729273+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 299,
+  "launches_total": 301,
   "failures": 8,
-  "planned_rest_of_year": 15,
+  "planned_rest_of_year": 14,
   "by_country": [
     [
       "United States",
-      169
+      170
     ],
     [
       "China",
-      95
+      96
     ],
     [
       "Russia",
@@ -50,7 +50,7 @@
     },
     {
       "name": "Jiuquan (China)",
-      "n": 33,
+      "n": 34,
       "lat": 40.91,
       "lon": 100.27
     },
@@ -122,7 +122,7 @@
     },
     {
       "name": "Starbase, Texas (US)",
-      "n": 2,
+      "n": 3,
       "lat": 26.0,
       "lon": -97.16
     },
