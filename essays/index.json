@@ -219,5 +219,39 @@
       "title": "Astrid Lindgren sobre el ataque de la URSS a Finlandia: diarios de 1939 que parecen noticias sobre Ucrania",
       "url": "https://proshcho.com/es/articulo/astrid-lindgren-sobre-el-ataque-de-la-urss-a-finlandia-diarios-de-1939-que-sobre"
     }
+  },
+  {
+    "slug": "shcho-podorozhchaie-koly-shi-zrobyt-reshtu-deshevoiu",
+    "date": "2026-12-23",
+    "author": "Олександр Зінченко",
+    "uk": {
+      "title": "Що подорожчає, коли ШІ зробить решту дешевою",
+      "url": "https://proshcho.com/article/shcho-podorozhchaie-koly-shi-zrobyt-reshtu-deshevoiu"
+    },
+    "en": {
+      "title": "What gets more expensive when AI makes everything else cheap",
+      "url": "https://proshcho.com/en/article/what-gets-more-expensive-when-ai-makes-the-rest-cheap"
+    },
+    "es": {
+      "title": "Qué se encarecerá cuando la IA abarate todo lo demás",
+      "url": "https://proshcho.com/es/articulo/que-se-encarecera-cuando-la-ia-abarate-lo-demas"
+    }
+  },
+  {
+    "slug": "kateryna-iushchenko",
+    "date": "2026-12-24",
+    "author": "Олександр Зінченко",
+    "uk": {
+      "title": "Катерина Ющенко: її вигнали з університету, а вона створила мову для перших комп'ютерів",
+      "url": "https://proshcho.com/article/kateryna-iushchenko"
+    },
+    "en": {
+      "title": "Kateryna Yushchenko: expelled from university, she created a language for the first computers",
+      "url": "https://proshcho.com/en/article/kateryna-yushchenko-the-programmer-who-created-a-language-for-early-computers"
+    },
+    "es": {
+      "title": "Kateryna Yushchenko: la expulsaron de la universidad y creó un lenguaje para los primeros ordenadores",
+      "url": "https://proshcho.com/es/articulo/kateryna-yushchenko-la-programadora-que-creo-un-lenguaje-para-los-primeros-ordenadores"
+    }
   }
 ]

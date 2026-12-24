@@ -377,6 +377,12 @@
       "value": "6 billion kilometers",
       "text": "Most of the ~37 trillion cells in our body are red blood cells, which contain no DNA. If you were to stretch the DNA of the roughly 3 trillion cells that have a nucleus into a single thread, it would be long enough to reach from Earth to Pluto.",
       "url": "https://proshcho.com/en/numbers/the-total-length-of-dna-molecules-in-one-human-body"
+    },
+    "es": {
+      "title": "Longitud total de las moléculas de ADN en el cuerpo de una persona",
+      "value": "6.000 millones de kilómetros",
+      "text": "La mayoría de las ~37 billones de células de nuestro cuerpo son eritrocitos, que no tienen ADN. Si se estirara en un solo hilo el ADN de aproximadamente 3 billones de células con núcleo, su longitud bastaría para trazar una ruta desde la Tierra hasta Plutón.",
+      "url": "https://proshcho.com/es/cifras/longitud-total-de-las-moleculas-de-adn-en-el-cuerpo-de-una-persona"
     }
   },
   {
@@ -394,6 +400,12 @@
       "value": "3,000,000",
       "text": "According to UNESCO estimates, there are about three million ships resting on the seabed. This underwater archive spans the entire history of humanity—from Phoenician and ancient Greek merchant vessels to wooden caravels, pirate schooners, and World War II battleships.",
       "url": "https://proshcho.com/en/numbers/the-number-of-shipwrecks-lying-on-the-ocean-floor"
+    },
+    "es": {
+      "title": "Número de barcos hundidos que yacen en el fondo del océano mundial",
+      "value": "3 000 000",
+      "text": "Según la UNESCO, cerca de tres millones de embarcaciones reposan en el fondo marino. Este archivo submarino abarca toda la historia de la humanidad: desde las naves mercantes fenicias y de la antigua Grecia hasta las carabelas de madera, las goletas piratas y los acorazados de la Segunda Guerra Mundial.",
+      "url": "https://proshcho.com/es/cifras/numero-de-barcos-hundidos-que-yacen-en-el-fondo-del-oceano-mundial"
     }
   },
   {
@@ -411,6 +423,12 @@
       "value": "680,000 hours",
       "text": "If you convert the average human lifespan (~78 years) into hours, it doesn't add up to very much. Out of these 680,000 hours, a person spends about 220,000 sleeping, over 90,000 working, and more than 100,000 hours of their life sitting in front of smartphone and computer screens.",
       "url": "https://proshcho.com/en/numbers/the-total-lifespan-of-an-average-modern-human"
+    },
+    "es": {
+      "title": "La duración total de la vida de una persona moderna promedio",
+      "value": "680.000 horas",
+      "text": "Si convertimos la edad media de una persona (~78 años) en horas, no parece tanto. De esas 680.000 horas, una persona dedica aproximadamente 220.000 a dormir, más de 90.000 a trabajar y ya pasa más de 100.000 horas de su vida sentada frente a las pantallas de teléfonos inteligentes y ordenadores.",
+      "url": "https://proshcho.com/es/cifras/la-duracion-total-de-la-vida-de-una-persona-moderna-promedio"
     }
   },
   {
@@ -428,6 +446,12 @@
       "value": "215,000,000 GB",
       "text": "The DNA molecule is the densest information carrier in the universe. One gram of artificially synthesized DNA can hold 215 petabytes of data (the equivalent of over 200,000 modern 1 TB hard drives) and store it without loss for thousands of years.",
       "url": "https://proshcho.com/en/numbers/the-amount-of-information-that-can-be-stored-in-just-1-gram-of-dna"
+    },
+    "es": {
+      "title": "La cantidad de información que cabe en solo 1 gramo de ADN",
+      "value": "215 000 000 GB",
+      "text": "La molécula de ADN es el soporte de información más denso del universo. Un gramo de ADN sintetizado artificialmente puede almacenar 215 petabytes de datos (el equivalente a más de 200.000 discos duros actuales de 1 TB) y conservarlos sin pérdidas durante miles de años.",
+      "url": "https://proshcho.com/es/cifras/la-cantidad-de-informacion-que-cabe-en-solo-1-gramo-de-adn"
     }
   },
   {
@@ -445,6 +469,12 @@
       "value": "60%",
       "text": "Of the more than 6,700 mammal species on the planet, approximately 1,500 are bats, and over 2,700 are rodents. All other mammals combined (from lions, elephants, and monkeys to whales and deer) make up less than 40% of the species diversity of our class.",
       "url": "https://proshcho.com/en/numbers/the-share-of-all-wild-mammal-species-on-earth-accounted-for-by-bats-and-rodents"
+    },
+    "es": {
+      "title": "Proporción de especies de mamíferos salvajes de la Tierra que son murciélagos o roedores",
+      "value": "60%",
+      "text": "De las más de 6700 especies de mamíferos del planeta, unas 1500 son murciélagos y más de 2700, roedores. Todos los demás mamíferos juntos (de leones, elefantes y monos a ballenas y ciervos) suman menos del 40 % de la diversidad de especies de nuestra clase.",
+      "url": "https://proshcho.com/es/cifras/proporcion-de-especies-de-mamiferos-salvajes-de-la-tierra-que-son-murcielagos-o"
     }
   },
   {
@@ -462,6 +492,12 @@
       "value": "15 minutes",
       "text": "Inside a stable atomic nucleus, neutrons can exist indefinitely. However, as soon as a neutron is released into open space, it becomes unstable and, on average, decays into a proton, an electron, and an antineutrino in 880 seconds (~14.7 minutes).",
       "url": "https://proshcho.com/en/numbers/the-lifespan-of-a-free-neutron-outside-an-atomic-nucleus"
+    },
+    "es": {
+      "title": "Cuánto «vive» un neutrón libre fuera del núcleo atómico",
+      "value": "15 minutos",
+      "text": "Dentro del núcleo de un átomo estable, los neutrones pueden existir indefinidamente. Sin embargo, en cuanto un neutrón queda libre en el espacio abierto, se vuelve inestable y, en promedio, se desintegra en un protón, un electrón y un antineutrino en 880 segundos (~14,7 minutos).",
+      "url": "https://proshcho.com/es/cifras/cuanto-vive-un-neutron-libre-fuera-del-nucleo-atomico"
     }
   },
   {
@@ -479,6 +515,12 @@
       "value": "100,000 words",
       "text": "In 2007, volunteers copied out the whole of \"To Kill a Mockingbird\" with one pencil: 100,388 words, or a few kilometers of line. The popular claim of 56 kilometers is about ten times too high. In the process, the weight of the graphite core will decrease by only a few grams.",
       "url": "https://proshcho.com/en/numbers/the-length-of-a-continuous-line-you-can-draw-with-a-single-standard-graphite"
+    },
+    "es": {
+      "title": "Esto es lo que se puede escribir con un lápiz de grafito corriente",
+      "value": "100 000 palabras",
+      "text": "En 2007, unos voluntarios copiaron con un solo lápiz la novela completa «Matar a un ruiseñor»: 100 388 palabras, es decir, varios kilómetros de línea. La afirmación extendida de que son 56 kilómetros está exagerada aproximadamente diez veces. Aun así, el peso de la mina de grafito solo disminuirá unos pocos gramos mientras se desgasta.",
+      "url": "https://proshcho.com/es/cifras/esto-es-lo-que-se-puede-escribir-con-un-lapiz-de-grafito-corriente"
     }
   },
   {
@@ -496,6 +538,12 @@
       "value": "27 seconds",
       "text": "A study at New York's Metropolitan Museum of Art showed that even in front of famous paintings, people linger on average for less than half a minute. This includes the time spent reading the label.",
       "url": "https://proshcho.com/en/numbers/the-average-time-a-museum-visitor-spends-in-front-of-a-single-exhibit"
+    },
+    "es": {
+      "title": "El tiempo medio que un visitante pasa ante una pieza del museo",
+      "value": "27 segundos",
+      "text": "Un estudio realizado en el Museo Metropolitano de Arte de Nueva York mostró que incluso ante cuadros famosos, la gente se detiene menos de medio minuto de media. Ese tiempo incluye la lectura de la cartela descriptiva.",
+      "url": "https://proshcho.com/es/cifras/el-tiempo-medio-que-un-visitante-pasa-ante-una-pieza-del-museo"
     }
   },
   {
