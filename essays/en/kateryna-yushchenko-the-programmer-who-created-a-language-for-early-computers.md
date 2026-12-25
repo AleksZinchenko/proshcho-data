@@ -50,7 +50,7 @@ It turned out differently. She moved to Kyiv and had nowhere to live; according 
 
 In Feofaniia, just outside Kyiv, a team led by Sergey Lebedev built the MESM in a former monastery hostel. It was the first electronic computer in the Soviet Union and had about 6,000 vacuum tubes. It went into regular operation at the end of 1951, and from early 1952 Yushchenko's laboratory was writing programs for it.
 
-A program in those days was a long string of binary codes. The machine had so little memory that a large problem had to be split up, with some parts computed by the MESM and others by people with mechanical calculators. Results were checked two or three times. Yushchenko and her husband, the programmer Oleksii Yushchenko, first lived in an office at the institute and then in half of a small house right there in Feofaniia. They had three children.
+A program in those days was made up of numeric codes. Each instruction told the machine what to do, which numbers to use and where to put the result. To keep track of them, programmers wrote the instructions out in columns and tables. The machine had so little memory that a large problem had to be split up, with some parts computed by the MESM and others by people with mechanical calculators. Results were checked two or three times. Yushchenko and her husband, the programmer Oleksii Yushchenko, first lived in an office at the institute and then in half of a small house right there in Feofaniia. They had three children.
 
 ## The address of an address
 
@@ -78,7 +78,7 @@ Her published work as a whole earned her a higher doctorate in physics and mathe
 
 ## Why the language was forgotten
 
-According to her son, in 1965 the institute's academic council decided to switch to the languages used abroad: Fortran, Cobol and Algol. The Address language was judged too difficult, and less was published about it. But on the machines that already had it, the Ural, Dnipro and Minsk, it survived into the 1970s.
+According to her son, in 1965 the institute's academic council decided to switch to the languages used abroad: Fortran, Cobol and Algol. The Address language was judged too difficult, and less was published about it. But on the machines that already had it, the Ural, Dnipro and Minsk, it survived into the 1970s. The ideas themselves never went away. Newer languages gave programmers more convenient tools, while work with addresses moved to a lower level, inside the systems, where it remains today.
 
 Yushchenko went on running a department at the Institute of Cybernetics and wrote textbooks and national standards for programming languages. In 1976 she was elected a corresponding member of the Ukrainian Academy of Sciences. Under her supervision 47 researchers earned a first doctorate and 11 a higher one. She also taught at Kyiv University, which had once expelled her.
 
@@ -122,3 +122,5 @@ Kateryna Yushchenko died in Kyiv on August 15, 2001.
 - [Harold Lawson — IEEE Computer Society](https://www.computer.org/profiles/harold-lawson)
 - [Kateryna Yushchenko (scientist) — Wikipedia](https://en.wikipedia.org/wiki/Kateryna_Yushchenko_(scientist))
 - Cover: Kateryna Rvachova in 1950 (photo by Sensei Sunsay, CC BY-SA 4.0, Wikimedia Commons, toned) and a diagram of addressing.
+
+*This article was updated on December 25, 2026, with information from the Borys Paton State Polytechnic Museum in Kyiv.*

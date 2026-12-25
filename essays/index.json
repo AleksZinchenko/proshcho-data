@@ -253,5 +253,56 @@
       "title": "Kateryna Yushchenko: la expulsaron de la universidad y creó un lenguaje para los primeros ordenadores",
       "url": "https://proshcho.com/es/articulo/kateryna-yushchenko-la-programadora-que-creo-un-lenguaje-para-los-primeros-ordenadores"
     }
+  },
+  {
+    "slug": "chy-spravdi-yevropa-vyvezla-svoi-vykydy-v-aziiu",
+    "date": "2026-12-24",
+    "author": "Олександр Зінченко",
+    "uk": {
+      "title": "Чи справді Європа просто вивезла свої викиди в Азію",
+      "url": "https://proshcho.com/article/chy-spravdi-yevropa-vyvezla-svoi-vykydy-v-aziiu"
+    },
+    "en": {
+      "title": "Did Europe really just ship its emissions to Asia?",
+      "url": "https://proshcho.com/en/article/did-europe-ship-its-emissions-to-asia"
+    },
+    "es": {
+      "title": "¿De verdad Europa se limitó a llevarse sus emisiones a Asia?",
+      "url": "https://proshcho.com/es/articulo/llevo-europa-sus-emisiones-a-asia"
+    }
+  },
+  {
+    "slug": "khto-v-nato-skilky-vytrachaie-na-oboronu",
+    "date": "2026-12-25",
+    "author": "Олександр Зінченко",
+    "uk": {
+      "title": "Хто в НАТО скільки витрачає на оборону: країни, гроші й ціль у 3,5%",
+      "url": "https://proshcho.com/article/khto-v-nato-skilky-vytrachaie-na-oboronu"
+    },
+    "en": {
+      "title": "Who in NATO spends how much on defense: countries, money and the 3.5% target",
+      "url": "https://proshcho.com/en/article/who-in-nato-spends-how-much-on-defense"
+    },
+    "es": {
+      "title": "Cuánto gasta en defensa cada país de la OTAN y cuánto falta para el 3,5 %",
+      "url": "https://proshcho.com/es/articulo/cuanto-gasta-en-defensa-cada-pais-de-la-otan"
+    }
+  },
+  {
+    "slug": "chyi-suputnyky-litaiut-nad-namy",
+    "date": "2026-12-25",
+    "author": "Олександр Зінченко",
+    "uk": {
+      "title": "Чиї супутники літають над нами: ми порахували",
+      "url": "https://proshcho.com/article/chyi-suputnyky-litaiut-nad-namy"
+    },
+    "en": {
+      "title": "Whose satellites are flying over us? We counted",
+      "url": "https://proshcho.com/en/article/whose-satellites-are-flying-over-us"
+    },
+    "es": {
+      "title": "¿De quién son los satélites que nos sobrevuelan? Los hemos contado",
+      "url": "https://proshcho.com/es/articulo/de-quien-son-los-satelites-que-nos-sobrevuelan"
+    }
   }
 ]

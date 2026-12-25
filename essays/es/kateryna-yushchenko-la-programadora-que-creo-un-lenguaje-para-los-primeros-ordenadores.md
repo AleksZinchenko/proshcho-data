@@ -50,7 +50,7 @@ No pudo ser. Se mudó a Kyiv, no tenía casa y, según su hijo Yurii, durante un
 
 En Feofaniia, a las afueras de Kyiv, el equipo de Serguéi Lébedev construyó la MESM en una antigua hospedería de un monasterio. Fue el primer ordenador electrónico de la Unión Soviética y tenía unas 6000 válvulas. Empezó a funcionar de forma regular a finales de 1951, y desde principios de 1952 el laboratorio de Yushchenko escribía programas para él.
 
-Un programa era entonces una larga serie de códigos binarios. La máquina tenía tan poca memoria que los problemas grandes se dividían: una parte la calculaba la MESM y otra, personas con calculadoras mecánicas. Los resultados se comprobaban dos o tres veces. Yushchenko y su marido, el programador Oleksii Yushchenko, vivieron primero en un despacho del instituto y después en la mitad de una casita en la propia Feofaniia. Tuvieron tres hijos.
+Un programa se componía entonces de códigos numéricos. Cada instrucción indicaba a la máquina qué hacer, con qué números y dónde guardar el resultado. Para no perderse, los programadores escribían las instrucciones en columnas y tablas. La máquina tenía tan poca memoria que los problemas grandes se dividían: una parte la calculaba la MESM y otra, personas con calculadoras mecánicas. Los resultados se comprobaban dos o tres veces. Yushchenko y su marido, el programador Oleksii Yushchenko, vivieron primero en un despacho del instituto y después en la mitad de una casita en la propia Feofaniia. Tuvieron tres hijos.
 
 ## La dirección de una dirección
 
@@ -78,7 +78,7 @@ Por el conjunto de su obra obtuvo el doctorado superior en Física y Matemática
 
 ## Por qué se olvidó el lenguaje
 
-Según su hijo, en 1965 el consejo científico decidió pasar a los lenguajes que se usaban en el extranjero: Fortran, Cobol y Algol. El lenguaje de direcciones se consideró difícil y se publicó menos sobre él. Pero en las máquinas que ya lo tenían, como las Ural, Dnipró y Minsk, siguió en uso hasta los años setenta.
+Según su hijo, en 1965 el consejo científico decidió pasar a los lenguajes que se usaban en el extranjero: Fortran, Cobol y Algol. El lenguaje de direcciones se consideró difícil y se publicó menos sobre él. Pero en las máquinas que ya lo tenían, como las Ural, Dnipró y Minsk, siguió en uso hasta los años setenta. Las ideas en sí no desaparecieron. Los nuevos lenguajes dieron a los programadores herramientas más cómodas, y el trabajo con direcciones pasó a un nivel inferior, dentro de los sistemas, donde sigue hoy.
 
 Yushchenko siguió al frente de un departamento del Instituto de Cibernética y escribió manuales y normas estatales de lenguajes de programación. En 1976 fue elegida miembro correspondiente de la Academia de Ciencias de Ucrania. Bajo su dirección, 47 investigadores obtuvieron el primer doctorado y 11, el superior. También dio clases en la Universidad de Kyiv, la misma que la había expulsado.
 
@@ -122,3 +122,5 @@ Kateryna Yushchenko murió en Kyiv el 15 de agosto de 2001.
 - [Harold Lawson — IEEE Computer Society](https://www.computer.org/profiles/harold-lawson)
 - [Kateryna Yushchenko (scientist) — Wikipedia](https://en.wikipedia.org/wiki/Kateryna_Yushchenko_(scientist))
 - Portada: Kateryna Rvachova en 1950 (foto de Sensei Sunsay, CC BY-SA 4.0, Wikimedia Commons, virada) y esquema de direccionamiento.
+
+*Artículo ampliado el 25 de diciembre de 2026 con información del Museo Politécnico Estatal Borys Paton de Kyiv.*
