@@ -1,29 +1,8 @@
 {
-  "updated": "2026-12-26T09:45:01.953311+00:00",
+  "updated": "2026-12-27T05:31:07.884444+00:00",
   "source": "Launch Library 2 (The Space Devs), compiled by proshcho.com",
-  "people": 10,
+  "people": 9,
   "stations": [
-    {
-      "crew": [
-        {
-          "name": "Чжу Яньчжу",
-          "agency": "Китай",
-          "name_en": "Zhu Yangzhu"
-        },
-        {
-          "name": "Тан Хунбо",
-          "agency": "Китай",
-          "name_en": "Tang Hongbo"
-        },
-        {
-          "name": "У І",
-          "agency": "Китай",
-          "name_en": "Wu Yi"
-        }
-      ],
-      "station": "«Тяньгун»",
-      "expedition": "Shenzhou 23 / Shenzhou 24"
-    },
     {
       "crew": [
         {
@@ -64,6 +43,22 @@
       ],
       "station": "МКС",
       "expedition": "Expedition 75"
+    },
+    {
+      "crew": [
+        {
+          "name": "Тан Хунбо",
+          "agency": "Китай",
+          "name_en": "Tang Hongbo"
+        },
+        {
+          "name": "У І",
+          "agency": "Китай",
+          "name_en": "Wu Yi"
+        }
+      ],
+      "station": "«Тяньгун»",
+      "expedition": "Shenzhou 24"
     }
   ]
 }

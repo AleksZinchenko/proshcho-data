@@ -304,5 +304,39 @@
       "title": "¿De quién son los satélites que nos sobrevuelan? Los hemos contado",
       "url": "https://proshcho.com/es/articulo/de-quien-son-los-satelites-que-nos-sobrevuelan"
     }
+  },
+  {
+    "slug": "novyi-harri-potter-shcho-zminyly-de-dyvytysia",
+    "date": "2026-12-27",
+    "author": "Олександр Зінченко",
+    "uk": {
+      "title": "Новий «Гаррі Поттер»: що змінили, де дивитися і чому перша серія зачепила українців",
+      "url": "https://proshcho.com/article/novyi-harri-potter-shcho-zminyly-de-dyvytysia"
+    },
+    "en": {
+      "title": "HBO's new Harry Potter: what changed, how to watch, and why the first episode made Ukrainians cry",
+      "url": "https://proshcho.com/en/article/new-harry-potter-series-what-changed-how-to-watch"
+    },
+    "es": {
+      "title": "La nueva Harry Potter de HBO: qué cambia, cuándo verla y por qué el primer episodio hace llorar a los ucranianos",
+      "url": "https://proshcho.com/es/articulo/nueva-harry-potter-hbo-que-cambia-cuando-verla"
+    }
+  },
+  {
+    "slug": "shi-ne-za-tu-robotu-nestacha-liudei-v-ukraini",
+    "date": "2026-12-27",
+    "author": "Олександр Зінченко",
+    "uk": {
+      "title": "ШІ береться не за ту роботу: чому він сам не закриє нестачу людей в Україні",
+      "url": "https://proshcho.com/article/shi-ne-za-tu-robotu-nestacha-liudei-v-ukraini"
+    },
+    "en": {
+      "title": "AI is good at the wrong jobs: why it won't fix Ukraine's labor shortage by itself",
+      "url": "https://proshcho.com/en/article/ai-wrong-jobs-ukraine-labor-shortage"
+    },
+    "es": {
+      "title": "La IA sirve para otros trabajos: por qué no resolverá por sí sola la falta de mano de obra en Ucrania",
+      "url": "https://proshcho.com/es/articulo/ia-otros-trabajos-falta-mano-de-obra-ucrania"
+    }
   }
 ]

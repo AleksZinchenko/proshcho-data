@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26T09:45:01.953311+00:00",
+  "updated": "2026-12-27T05:31:07.884444+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 304,
+  "launches_total": 307,
   "failures": 8,
-  "planned_rest_of_year": 7,
+  "planned_rest_of_year": 6,
   "by_country": [
     [
       "США",
-      171
+      172
     ],
     [
       "Китай",
-      97
+      99
     ],
     [
       "Росія",
@@ -38,7 +38,7 @@
   "launch_sites": [
     {
       "name": "Ванденберг (США)",
-      "n": 81,
+      "n": 82,
       "lat": 34.63,
       "lon": -120.61
     },
@@ -50,8 +50,8 @@
     },
     {
       "name": "Цзюцюань (Китай)",
-      "n": 34,
-      "lat": 40.91,
+      "n": 35,
+      "lat": 40.92,
       "lon": 100.27
     },
     {
@@ -80,9 +80,9 @@
     },
     {
       "name": "Хайян, морський старт (Китай)",
-      "n": 10,
-      "lat": 30.55,
-      "lon": 118.67
+      "n": 11,
+      "lat": 31.1,
+      "lon": 118.9
     },
     {
       "name": "Січан (Китай)",
