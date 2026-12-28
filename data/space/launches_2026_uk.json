@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-27T05:31:07.884444+00:00",
+  "updated": "2026-12-28T11:12:34.689299+00:00",
   "source": "Launch Library 2 (The Space Devs), aggregated by proshcho.com",
   "year": 2026,
-  "launches_total": 307,
+  "launches_total": 309,
   "failures": 8,
-  "planned_rest_of_year": 6,
+  "planned_rest_of_year": 3,
   "by_country": [
     [
       "США",
-      172
+      173
     ],
     [
       "Китай",
@@ -20,7 +20,7 @@
     ],
     [
       "Європа",
-      8
+      9
     ],
     [
       "Індія",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Махія (Нова Зеландія)",
-      "n": 21,
+      "n": 22,
       "lat": -39.26,
       "lon": 177.86
     },
@@ -92,7 +92,7 @@
     },
     {
       "name": "Куру (Французька Гвіана)",
-      "n": 7,
+      "n": 8,
       "lat": 5.25,
       "lon": -52.78
     },
